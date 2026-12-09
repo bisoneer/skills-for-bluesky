@@ -56,4 +56,4 @@ Skills in this repo are individually licensed. Check each skill's `SKILL.md` for
 
 ## Attribution
 
-Built by [Justin Brock](https://github.com/bisoneer). Not affiliated with Bluesky.
+Built by [bisoneer](https://github.com/bisoneer). Not affiliated with Bluesky.
