@@ -15,7 +15,7 @@ _More skills coming._
 ## Quick start
 
 ```shell
-git clone https://github.com/jbrck/skills-for-bluesky.git
+git clone https://github.com/bisoneer/skills-for-bluesky.git
 cd skills-for-bluesky/seed-post-blsky
 pip install atproto
 python3 scripts/seed-post-blsky.py "hermes agent"
@@ -48,7 +48,7 @@ The root `README.md` skills table should be updated when a new skill is added.
 
 ## Porting from skills-for-x
 
-Each skill in this repo is a port of the corresponding skill from [skills-for-x](https://github.com/jbrck/skills-for-x). The binary-chop algorithm is platform-agnostic and ports cleanly. The API surface is cleaner on Bluesky.
+Each skill in this repo is a port of the corresponding skill from [skills-for-x](https://github.com/bisoneer/skills-for-x). The binary-chop algorithm is platform-agnostic and ports cleanly. The API surface is cleaner on Bluesky.
 
 ## License
 
@@ -56,4 +56,4 @@ Skills in this repo are individually licensed. Check each skill's `SKILL.md` for
 
 ## Attribution
 
-Built by [Justin Brock](https://github.com/jbrck). Not affiliated with Bluesky.
+Built by [Justin Brock](https://github.com/bisoneer). Not affiliated with Bluesky.

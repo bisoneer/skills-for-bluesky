@@ -1,7 +1,7 @@
 ---
 name: seed-post-blsky
 description: "Find the first-ever mention of any phrase on Bluesky — binary-chop archive search + growth timeline"
-author: https://github.com/jbrck
+author: https://github.com/bisoneer
 license: MIT
 platforms: [linux, macos]
 card: card.png

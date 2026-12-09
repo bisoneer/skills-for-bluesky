@@ -198,4 +198,4 @@ Full search with growth scan runs in 1-3 minutes and makes ~30-50 API calls.
 
 ## License
 
-MIT. Part of the [skills-for-bluesky](https://github.com/jbrck/skills-for-bluesky) collection.
+MIT. Part of the [skills-for-bluesky](https://github.com/bisoneer/skills-for-bluesky) collection.
